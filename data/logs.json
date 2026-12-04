@@ -1,5 +1,30 @@
 [
   {
+    "id": "1796394786436",
+    "timestamp": "2026-12-04T14:33:06.436Z",
+    "manual": false,
+    "status": "success",
+    "eventsCount": 1,
+    "selectedEvents": 1,
+    "daysForward": 1,
+    "scheduleHour": 17,
+    "scheduleMinute": 0,
+    "events": [
+      {
+        "title": "Tennis instructors course",
+        "startTime": "2026-12-04T06:00:00.000Z",
+        "location": "Rokach 4, Tel Aviv",
+        "weather": {
+          "temp": 14,
+          "rain": 60,
+          "wind": 8.8,
+          "isBad": true
+        }
+      }
+    ],
+    "message": "🎾 <b>Tennis — Friday, 4 December 2026</b>\n\n<b>Tennis instructors course</b>\n🕐 08:00–15:00\n📍 Rokach 4, Tel Aviv\n🌡 14°C  🌧 Rain: 60%  💨 Wind: 8.8 km/h\n⚠️ Bad conditions\n\n⚠️ <b>Weather is not ideal. Consider cancelling or rescheduling.</b>"
+  },
+  {
     "id": "1796308385648",
     "timestamp": "2026-12-03T14:33:05.648Z",
     "manual": false,
