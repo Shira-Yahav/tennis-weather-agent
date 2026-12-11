@@ -1,5 +1,52 @@
 [
   {
+    "id": "1796999585682",
+    "timestamp": "2026-12-11T14:33:05.682Z",
+    "manual": false,
+    "status": "success",
+    "eventsCount": 3,
+    "selectedEvents": 3,
+    "daysForward": 1,
+    "scheduleHour": 17,
+    "scheduleMinute": 0,
+    "events": [
+      {
+        "title": "Tennis instructors course",
+        "startTime": "2026-12-11T06:00:00.000Z",
+        "location": "Rokach 4, Tel Aviv",
+        "weather": {
+          "temp": 9.6,
+          "rain": 0,
+          "wind": 4.2,
+          "isBad": false
+        }
+      },
+      {
+        "title": "Rokach 4, Tel Aviv — Court 7",
+        "startTime": "2026-12-12T13:00:00.000Z",
+        "location": "Rokach 4, Tel Aviv",
+        "weather": {
+          "temp": 20.2,
+          "rain": 0,
+          "wind": 4.5,
+          "isBad": false
+        }
+      },
+      {
+        "title": "Rokach 4, Tel Aviv — Court 9",
+        "startTime": "2026-12-12T14:00:00.000Z",
+        "location": "Rokach 4, Tel Aviv",
+        "weather": {
+          "temp": 19.6,
+          "rain": 0,
+          "wind": 7.6,
+          "isBad": false
+        }
+      }
+    ],
+    "message": "🎾 <b>Tennis — Friday, 11 December 2026 – Saturday, 12 December 2026</b>\n\n📅 <b>Friday, 11 December 2026</b>\n<b>Tennis instructors course</b>\n🕐 08:00–15:00\n📍 Rokach 4, Tel Aviv\n🌡 9.6°C  🌧 Rain: 0%  💨 Wind: 4.2 km/h\n✅ Good conditions\n\n📅 <b>Saturday, 12 December 2026</b>\n<b>Rokach 4, Tel Aviv — Court 7</b>\n🕐 15:00–16:00\n📍 Rokach 4, Tel Aviv\n🌡 20.2°C  🌧 Rain: 0%  💨 Wind: 4.5 km/h\n✅ Good conditions\n\n📅 <b>Saturday, 12 December 2026</b>\n<b>Rokach 4, Tel Aviv — Court 9</b>\n🕐 16:00–17:00\n📍 Rokach 4, Tel Aviv\n🌡 19.6°C  🌧 Rain: 0%  💨 Wind: 7.6 km/h\n✅ Good conditions\n\nAll clear — enjoy your game! 🎾"
+  },
+  {
     "id": "1796913186337",
     "timestamp": "2026-12-10T14:33:06.337Z",
     "manual": false,
