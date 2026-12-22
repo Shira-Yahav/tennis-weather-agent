@@ -1,5 +1,30 @@
 [
   {
+    "id": "1797949986278",
+    "timestamp": "2026-12-22T14:33:06.278Z",
+    "manual": false,
+    "status": "success",
+    "eventsCount": 1,
+    "selectedEvents": 1,
+    "daysForward": 1,
+    "scheduleHour": 17,
+    "scheduleMinute": 0,
+    "events": [
+      {
+        "title": "Tennis",
+        "startTime": "2026-12-23T17:30:00.000Z",
+        "location": "Rokach Blvd 4, Tel Aviv-Yafo, Israel",
+        "weather": {
+          "temp": 20.7,
+          "rain": 0,
+          "wind": 2.8,
+          "isBad": false
+        }
+      }
+    ],
+    "message": "🎾 <b>Tennis — Wednesday, 23 December 2026</b>\n\n<b>Tennis</b>\n🕐 19:30–21:30\n📍 Rokach Blvd 4, Tel Aviv-Yafo, Israel\n🌡 20.7°C  🌧 Rain: 0%  💨 Wind: 2.8 km/h\n✅ Good conditions\n\nAll clear — enjoy your game! 🎾"
+  },
+  {
     "id": "1797863585577",
     "timestamp": "2026-12-21T14:33:05.577Z",
     "manual": false,
