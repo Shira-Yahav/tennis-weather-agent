@@ -1,5 +1,30 @@
 [
   {
+    "id": "1798122785633",
+    "timestamp": "2026-12-24T14:33:05.633Z",
+    "manual": false,
+    "status": "success",
+    "eventsCount": 1,
+    "selectedEvents": 1,
+    "daysForward": 1,
+    "scheduleHour": 17,
+    "scheduleMinute": 0,
+    "events": [
+      {
+        "title": "Tennis instructors course",
+        "startTime": "2026-12-25T06:00:00.000Z",
+        "location": "Derech HaTennis 6 Ramat HaSharon IL 4710001, Derech HaTennis, Ramat HaSharon, Israel",
+        "weather": {
+          "temp": 18.1,
+          "rain": 0,
+          "wind": 8.4,
+          "isBad": false
+        }
+      }
+    ],
+    "message": "🎾 <b>Tennis — Friday, 25 December 2026</b>\n\n<b>Tennis instructors course</b>\n🕐 08:00–15:00\n📍 Derech HaTennis 6 Ramat HaSharon IL 4710001, Derech HaTennis, Ramat HaSharon, Israel\n🌡 18.1°C  🌧 Rain: 0%  💨 Wind: 8.4 km/h\n✅ Good conditions\n\nAll clear — enjoy your game! 🎾"
+  },
+  {
     "id": "1797949986278",
     "timestamp": "2026-12-22T14:33:06.278Z",
     "manual": false,
